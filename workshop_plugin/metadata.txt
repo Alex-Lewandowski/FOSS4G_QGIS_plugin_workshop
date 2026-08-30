@@ -1,0 +1,8 @@
+[general]
+name=FOSS4G Workshop
+email=aflewandowski@alaska.edu
+author=Alex Lewandowski
+qgisMinimumVersion=4.0
+description=My first plugin
+about=A plugin developed during FOSS4G 2026
+version=0.0.1
